@@ -1,37 +1,34 @@
+# Nadjejda Espinel Velasco personal website
 
-<div align="center">
+A first GitHub Pages-ready version of a personal academic and professional website for Nadjejda Espinel Velasco, PhD.
 
-# 🎉 Congratulations JLEsp1nel! 🎉
+## Structure
 
-<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
+- `index.html`: single-page website content and navigation.
+- `css/styles.css`: visual system, responsive layout and components.
+- `js/script.js`: mobile menu and reveal-on-scroll interactions.
+- `assets/images/`: provisional local illustrations that can be replaced with final photographs.
+- `assets/cv/`: CV download location.
 
-### 🌟 You've successfully completed the exercise! 🌟
+## Open locally
 
-## 🚀 Share Your Success!
+Double-click `index.html`, or serve the folder with any local static server.
 
-**Show off your new skills and inspire others!**
+## Publish with GitHub Pages
 
-<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FJLEsp1nel%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
-</a>
-<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FJLEsp1nel%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
-</a>
-<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22GitHub%20Pages%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FJLEsp1nel%2Fskills-github-pages%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn%0A" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
-</a>
+1. Create a GitHub repository.
+2. Upload the contents of this folder to the repository root.
+3. In GitHub, open **Settings → Pages**.
+4. Choose **Deploy from a branch**, select the main branch and the root folder.
+5. Save and wait for GitHub to publish the site.
 
-### 🎯 What's Next?
-**Keep the momentum going!**
+## Replace provisional content
 
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/JLEsp1nel/skills-github-pages/issues/1)
-[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://skills.github.com)
+- Replace the SVG files in `assets/images/` with final JPG, PNG or WebP images and update the `src` paths in `index.html`.
+- Replace placeholder publications with verified records and DOI links.
+- Update the email, LinkedIn, ORCID and Google Scholar links in the Contact section.
+- Replace `assets/cv/Nadjejda_Espinel_Velasco_CV.pdf` with the final CV.
+- Add a new project by copying one `project-card` block in `index.html`.
 
-*There's no better way to learn than building things!* 🚀
-
-</div>
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+All contact details, publication records and images in this first version are provisional.
 
